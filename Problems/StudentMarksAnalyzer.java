@@ -1,4 +1,4 @@
-package Practice;
+package Problems;
 
 class StudentAnalyzer{
     public void MarksAnalysis(double marks[]) {
