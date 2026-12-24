@@ -2,18 +2,18 @@ package Problems;
 
 class MaximumSubarraySum{
     public void maximumSubarraySum(int arr[]){
-        int sum = 0;
-        int highest = Integer.MIN_VALUE;
+        int currentSum = 0;
+        int maxsum = Integer.MIN_VALUE;
         for(int i = 0; i < arr.length; i++) {
-            for(int j = i; j < arr.length; j++) {
-                sum += arr[j];
-                if(sum > highest) {
-                    highest = sum;
-                }
+            currentSum += arr[i];
+            if(currentSum > maxsum) {
+                maxsum = currentSum;
             }
-            sum = 0;
+            if(currentSum < 0) {
+                currentSum = 0;
+            }
         }
-        System.out.println(highest);
+        System.out.println(maxsum);
     }
 }
 public class MaximumSubarray {
